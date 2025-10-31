@@ -98,5 +98,5 @@ Bảng này mô tả các tiêu chí để đánh giá dự án "Máy tính tổ
 | **Quản lý Trạng thái (State)** | Sử dụng hook `useState` và cấu trúc thành phần (component) React chính xác để quản lý dữ liệu.                                     |     25/25      |
 | **Xử lý lỗi (Validation)**     | Ứng dụng xử lý các trường hợp nhập liệu không hợp lệ (ví dụ: để trống, nhập chữ) một cách mượt mà, hiển thị thông báo lỗi rõ ràng. |     15/15      |
 | **Chất lượng Code**            | Code có cấu trúc tốt, dễ đọc, tuân thủ các quy ước của React và có bình luận (comments) giải thích các phần logic quan trọng.      |     20/20      |
-| **Triển khai (Hosting)**       | Ứng dụng được triển khai công khai và có thể truy cập được qua một liên kết (URL) (ví dụ: Vercel, Netlify, GitHub Pages).          |     10/10      |
+| **Triển khai (Hosting)**       | https://ia03-assignment.vercel.app/                                                                                                |     10/10      |
 | **TỔNG CỘNG**                  |                                                                                                                                    |    **100**     |
